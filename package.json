@@ -1,0 +1,44 @@
+{
+  "name": "csv-embeddings-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for CSV to embeddings with PostgreSQL pgvector, search, and grounding",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "start:http": "node dist/http.js",
+    "dev": "tsx watch src/index.ts",
+    "dev:http": "PORT=3030 tsx watch src/http.ts",
+    "type-check": "tsc --noEmit",
+    "frontend:install": "cd frontend && npm install",
+    "frontend:dev": "cd frontend && npm run dev",
+    "frontend:build": "cd frontend && npm run build",
+    "install:all": "npm install && cd frontend && npm install"
+  },
+  "keywords": [
+    "mcp",
+    "vector-db",
+    "postgresql",
+    "pgvector",
+    "embeddings",
+    "agent"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.6.0",
+    "csv-parse": "^5.5.7",
+    "dotenv": "^16.4.5",
+    "openai": "^4.28.4",
+    "pg": "^8.12.0",
+    "winston": "^3.13.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "@types/pg": "^8.11.6",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.3"
+  }
+}
